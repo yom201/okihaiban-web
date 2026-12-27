@@ -304,7 +304,7 @@ def source_audit() -> tuple[list[str], list[str]]:
         internal_route(href) == quality_route for href in home_page.main_hrefs
     ):
         errors.append("homepage main content must link to the image-quality page for mobile visitors")
-    indoor_detail = "見たいのは、部屋の「細部」です。"
+    indoor_detail = "見たいのは部屋の「細部」です。"
     home_source = (PUBLIC / "index.html").read_text(encoding="utf-8")
     if (
         (home_page is not None and "remote-quality" in home_page.ids)
