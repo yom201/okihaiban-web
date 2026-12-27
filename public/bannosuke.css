@@ -715,6 +715,12 @@ h3 {
   font-weight: 720;
 }
 
+.phone-safety-entry p a {
+  color: #8f1f19;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .phone-safety-entry .button {
   white-space: nowrap;
 }

@@ -377,6 +377,23 @@
   font-weight: 720;
 }
 
+.app-lock-note {
+  border-color: rgba(31, 78, 95, 0.22);
+  background: #eef5f6;
+}
+
+.app-lock-note .data-warning-mark {
+  background: #1f4e5f;
+}
+
+.app-lock-note h3 {
+  color: #173c49;
+}
+
+.app-lock-note p {
+  color: #37505a;
+}
+
 .indoor-section {
   background: #ffffff;
 }
