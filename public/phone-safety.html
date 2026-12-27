@@ -22,7 +22,7 @@
     <link rel="canonical" href="https://okihaiban.com/phone-safety" />
     <link rel="icon" type="image/png" href="/assets/okihaiban_app_icon_512x512.png" />
     <link rel="stylesheet" href="/bannosuke.css?v=20260726-1" />
-    <link rel="stylesheet" href="/phone-safety.css?v=20261228-1" />
+    <link rel="stylesheet" href="/phone-safety.css?v=20261228-3" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -85,8 +85,7 @@
             <p class="section-kicker">PHONE SAFETY</p>
             <h1 id="phone-safety-title">スマホの盗難に注意してください。</h1>
             <p class="phone-safety-lead">
-              置き配番は、余ったスマホを使うことを想定したアプリです。
-              それでも、アプリを前面に表示したまま玄関付近へ設置する以上、端末自体が持ち去られる可能性はゼロではありません。
+              玄関付近に置くスマホの選び方と、持ち去られにくい置き方をまとめました。
             </p>
             <div class="phone-safety-hero-actions">
               <a class="button primary" href="#essentials">設置前の注意を見る</a>
@@ -149,7 +148,7 @@
               <h3>簡単に外れないように固定する</h3>
               <p>
                 落下やドアの振動だけでなく、手が届く場所から簡単に外せないかも確認します。
-                ただし、固定具を使っても持ち去りを完全に防げるものではありません。
+                
               </p>
               <a href="/smartphone-mounts">取り付け方と固定時の注意を見る <span aria-hidden="true">→</span></a>
             </article>
@@ -166,27 +165,19 @@
             </div>
           </aside>
 
-          <aside id="app-lock" class="data-warning app-lock-note" aria-labelledby="app-lock-title">
-            <span class="data-warning-mark" aria-hidden="true">✓</span>
-            <div>
-              <h3 id="app-lock-title">アプリのロックをオンにして、記録と設定を守る。</h3>
-              <p>
-                置き配番の設定にある「アプリのロック」をオンにすると、記録・設定・連携アカウントを見るときに、端末の暗証番号・指紋・顔での確認が必要になります。
-                初期状態ではオフなので、設置する前にオンにしてください。
-              </p>
-              <p>
-                オンにしておくと、監視を始めた時に自動でアプリのロックがかかります。アプリがロックされている間も、監視と記録は続きます。監視を止めるときは、先にロックを解除します。
-              </p>
-              <p>
-                iPhoneでは、端末の画面をロックしたり、ほかのアプリに切り替えたりすると監視が止まります。置き配番を画面に開いたままにしてください。
-              </p>
-              <p>
-                端末に画面ロックを設定していない場合は、アプリ用の4桁の番号を決めて使います。この番号を忘れるとアプリの入れ直しが必要になり、端末内の記録は消えます。先に端末の画面ロックを設定することをおすすめします。
-              </p>
-              <p>
-                守られるのは置き配番の中だけです。ほかのアプリや写真は守られず、端末の持ち去りを防ぐものでもありません。
-              </p>
-            </div>
+          <aside id="app-lock" class="app-lock-note" aria-labelledby="app-lock-title">
+            <h3 id="app-lock-title">アプリのロック</h3>
+            <p>オンにすると、記録や設定を開くのに暗証番号・指紋・顔認証が必要になります。</p>
+            <ol class="app-lock-steps">
+              <li>
+                <span>設定の「アプリのロック」を押す</span>
+                <img src="/assets/screens/app-lock-1.jpg" width="960" height="200" loading="lazy" alt="置き配番の設定画面。プライバシーの欄に「アプリのロック」の行がある" />
+              </li>
+              <li>
+                <span>スイッチをオンにする</span>
+                <img src="/assets/screens/app-lock-2.jpg" width="960" height="200" loading="lazy" alt="アプリのロックの画面。「アプリのロックを使う」のスイッチがオンになっている" />
+              </li>
+            </ol>
           </aside>
         </div>
       </section>
@@ -273,7 +264,7 @@
           <aside class="cloud-caution" aria-label="Gmail送信時の注意">
             <strong>通信状況によっては、画像が届かないことがあります。</strong>
             <p>
-              送信にかかる時間は、端末やインターネット接続の状態によって変わります。送信が完了する前に電源が切れたり、通信が途切れたりした場合は、画像を確認できないことがあります。
+              送信が終わる前に、電源や通信が切れた場合です。
             </p>
           </aside>
 
@@ -289,8 +280,7 @@
               <li>テスト検知を行い、実際にメールを受け取る</li>
             </ul>
             <p class="requirements-note">
-              Gmail通知は初期状態ではOFFです。設定を終えただけで安心せず、設置場所で一度試してから使ってください。
-              検知時のメールは、初期設定では1時間に10件までです。上限に達している間の検知はメールで届きません。件数は設定で変えられます。
+              Gmail通知は初期状態ではOFFです。メールは初期設定で1時間に10件までで、件数は設定で変えられます。
             </p>
           </div>
         </div>
@@ -301,7 +291,7 @@
           <div class="phone-safety-heading">
             <p class="section-kicker">BEFORE YOU LEAVE IT</p>
             <h2 id="checklist-title">設置する前の、6項目。</h2>
-            <p>毎回すべてをやり直す必要はありません。端末を準備した時と、設定を変えた時に確認してください。</p>
+            <p>端末を準備した時と、設定を変えた時に確認してください。</p>
           </div>
 
           <ol class="preflight-list">
@@ -316,7 +306,7 @@
               <span>2</span>
               <div>
                 <h3>アプリのロックをオンにした</h3>
-                <p>監視を始めた後にロックの画面が出て、自分で解除できることを確かめます。</p>
+                <p>自分で解除できることも確かめます。</p>
               </div>
             </li>
             <li>
